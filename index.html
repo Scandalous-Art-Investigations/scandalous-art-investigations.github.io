@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist | Scandalous Art Investigations</title>
+    <style>
+        :root {
+            --bg-color: #0d0d0d;
+            --text-color: #eaeaea;
+            --accent: #f5b041;
+            --font-main: 'Courier New', Courier, monospace;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-main);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .canvas-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            opacity: 0.15;
+            background-image: radial-gradient(var(--accent) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+            text-align: center;
+            padding: 2rem;
+            border: 1px solid rgba(245, 176, 65, 0.3);
+            background: rgba(13, 13, 13, 0.8);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 20px rgba(0,0,0,0.8);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--accent);
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            font-weight: normal;
+            letter-spacing: 2px;
+            color: #888;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .links a {
+            color: var(--text-color);
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent);
+            padding-bottom: 3px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        .links a:hover {
+            color: var(--accent);
+            border-bottom-color: transparent;
+        }
+
+        .golden-ratio {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            border: 1px solid rgba(255,255,255,0.05);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="canvas-bg"></div>
+    <div class="container">
+        <h1>Artist</h1>
+        <h2>Scandalous Art Investigations</h2>
+        <p>Parametrics, golden ratio, fractals, numerology, stencil street art. Converting past visual projects into programmable web applications.</p>
+        <p>The greatest artist in human history. Classical meets modern.</p>
+        <div class="links">
+            <a href="https://github.com/Scandalous-Art-Investigations" target="_blank">GitHub</a>
+            <a href="#" target="_blank">Portfolio (Coming Soon)</a>
+        </div>
+    </div>
+</body>
+</html>
